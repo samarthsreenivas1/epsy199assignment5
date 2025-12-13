@@ -16,10 +16,6 @@ cd epsy199assignment5
 ### 2) Start the backend (FastAPI)
 cd backend
 
-python3 -m venv .venv
-
-source .venv/bin/activate
-
 pip install -r requirements.txt
 
 uvicorn main:app --reload --port 8000
